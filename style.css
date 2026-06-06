@@ -1,0 +1,201 @@
+body {
+    font-family: arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background-color: #5e35b1;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+nav a {
+     color: white;
+     margin: 0 15px;
+     text-decoration: none;
+     font-weight: bolder;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.cards {
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.botao{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #27ae60;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.botao:hover {
+     background-color: #219150;
+}
+
+footer{
+    background-color: #5e35b1;
+    color: white;
+    padding: 30px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*hero*/
+.hero {
+    background: linear-gradient(135deg, #5e35b1, #2563EB);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+/*botão mais forte*/
+.botao {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #27ae60;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #1e874b;
+    transform: scale(1.05);
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    width: 260px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+nav {
+    background-color: #5e35b1;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 2em;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+}
+
+main {
+    background-image:
+        linear-gradient(
+            rgba(255,255,255,0.85),
+            rgba(255,255,255,0.85)
+        ),
+        url("nyu.png");
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+}
+
+.imagem-destaque {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    display: block;
+}
+#formulario {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#formulario h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input,
+select {
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button.botao {
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
